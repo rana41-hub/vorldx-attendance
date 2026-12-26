@@ -42,7 +42,7 @@ const MainApp: React.FC = () => {
         <View style={styles.splashContent}>
           <ActivityIndicator size="large" color={colors.primary} />
           <Text style={[styles.splashText, { color: colors.textSecondary }]}>
-            Restoring VorldX Session...
+            Restoring Session...
           </Text>
         </View>
       </SafeAreaView>

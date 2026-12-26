@@ -1,5 +1,5 @@
 /**
- * Shared date, time, and duration formatting utilities for VorldX Mobile.
+ * Shared date, time, and duration formatting utilities for Attendance Management System Mobile.
  */
 
 /**

@@ -202,7 +202,7 @@ export class ApiService {
 
     if (response.user.role !== 'EMPLOYEE') {
       throw new Error(
-        'Administrator accounts cannot access employee self-service on mobile. Please log in through the VorldX Admin Web portal.'
+        'Administrator accounts cannot access employee self-service on mobile. Please log in through the Admin Web portal.'
       );
     }
 

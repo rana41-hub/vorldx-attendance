@@ -1,12 +1,12 @@
-# VorldX Backend Architecture and API Specification
+# Attendance Management System — Backend Architecture and API Specification
 
-This document provides a comprehensive technical reference for the FastAPI backend service of the **VorldX Attendance Management System**. It covers the system architecture, startup lifecycle, database modeling, authentication and authorization pipelines, business domain services, and an exhaustive inventory of all API endpoints.
+This document provides a comprehensive technical reference for the FastAPI backend service of the **Attendance Management System**. It covers the system architecture, startup lifecycle, database modeling, authentication and authorization pipelines, business domain services, and an exhaustive inventory of all API endpoints.
 
 ---
 
 ## 1. System Architecture Overview
 
-The VorldX backend is engineered as an asynchronous, modular REST service using **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL 14+**. It is designed with clean architectural boundaries separating transport, domain logic, and data persistence:
+The backend is engineered as an asynchronous, modular REST service using **FastAPI**, **SQLAlchemy 2.0**, and **PostgreSQL 14+**. It is designed with clean architectural boundaries separating transport, domain logic, and data persistence:
 
 ```
 [ HTTP Clients: Admin Web / Employee Mobile ]
@@ -51,7 +51,7 @@ The VorldX backend is engineered as an asynchronous, modular REST service using 
 The backend entry point is located in `backend/app/main.py`. The service leverages modern asynchronous lifespan management (`@asynccontextmanager`):
 
 ### Startup Sequence (`lifespan`)
-1. **Logging Initialization**: Configures application-level loggers (`vorldx.app`) with structured time, severity level, and module information.
+1. **Logging Initialization**: Configures application-level loggers (`attendance.app`) with structured time, severity level, and module information.
 2. **Environment & Connection Log**: Emits initialization telemetry, printing the active environment mode and a masked database connection string (`masked_database_url` masks passwords).
 3. **CORS Middleware Configuration**:
    - In production, restricts origins to explicitly configured whitelists (`settings.allowed_origins`).

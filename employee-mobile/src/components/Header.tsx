@@ -12,7 +12,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenProfile }) => {
   const { colors, isDark } = useTheme();
 
   const getInitials = () => {
-    if (!currentEmployee) return 'VX';
+    if (!currentEmployee) return 'AM';
     return `${currentEmployee.first_name[0] || ''}${currentEmployee.last_name[0] || ''}`.toUpperCase();
   };
 

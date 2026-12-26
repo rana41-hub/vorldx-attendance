@@ -87,12 +87,9 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
             </div>
             <div>
               <div className="font-bold text-sm tracking-wide text-white dark:text-[#EAF2FF] flex items-center gap-1.5">
-                VorldX
-                <span className="text-[10px] px-1.5 py-0.5 rounded bg-indigo-500/20 text-indigo-300 dark:bg-[#22D3EE]/20 dark:text-[#22D3EE] font-semibold border border-indigo-500/30 dark:border-[#22D3EE]/30">
-                  PRO
-                </span>
+                Attendance
               </div>
-              <div className="text-[11px] font-medium text-slate-400 dark:text-[#7E93B5]">Attendance Hub</div>
+              <div className="text-[11px] font-medium text-slate-400 dark:text-[#7E93B5]">Management System</div>
             </div>
           </div>
           <button
@@ -143,7 +140,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
                   {user?.admin_id || 'Administrator'}
                 </div>
                 <div className="text-[10px] text-slate-400 dark:text-[#7E93B5] truncate">
-                  {user?.email || 'admin@vorldx.com'}
+                  {user?.email || 'admin@company.com'}
                 </div>
               </div>
             </div>
@@ -183,7 +180,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
                 {currentNav.name}
               </h1>
               <div className="hidden sm:flex items-center text-[11px] text-slate-400 dark:text-[#7E93B5] gap-1.5">
-                <span>VorldX Admin</span>
+                <span>Admin</span>
                 <span>/</span>
                 <span className="text-slate-600 dark:text-[#A9BCD8] font-medium">{currentNav.name}</span>
               </div>

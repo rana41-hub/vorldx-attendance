@@ -12,7 +12,7 @@ logging.basicConfig(
     level=logging.INFO if not settings.DEBUG else logging.DEBUG,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
 )
-logger = logging.getLogger("vorldx.app")
+logger = logging.getLogger("attendance.app")
 
 
 @asynccontextmanager
@@ -25,7 +25,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="VorldX Employee Attendance System",
+    title="Attendance Management System",
     description="Backend API for employee attendance management, QR check-in, and leave management.",
     version="1.0.0",
     lifespan=lifespan,
@@ -54,7 +54,7 @@ app.include_router(api_v1_router)
 @app.get("/", tags=["Root"])
 def root():
     return {
-        "message": "VorldX Attendance API is running",
+        "message": "Attendance Management System API is running",
         "status": "success",
     }
 
@@ -63,7 +63,7 @@ def root():
 def health_check():
     return {
         "status": "healthy",
-        "service": "vorldx-attendance-api",
+        "service": "attendance-management-api",
         "environment": settings.ENVIRONMENT,
     }
 

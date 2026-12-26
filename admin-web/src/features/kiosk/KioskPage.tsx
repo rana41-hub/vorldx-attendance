@@ -50,7 +50,7 @@ export const KioskPage: React.FC = () => {
       const message =
         err instanceof ApiError
           ? err.message
-          : 'Unable to connect to VorldX Attendance API. Reconnecting...';
+          : 'Unable to connect to Attendance API. Reconnecting...';
       setErrorMessage(message);
     } finally {
       setIsLoading(false);
@@ -196,7 +196,7 @@ export const KioskPage: React.FC = () => {
             </div>
             <div className="min-w-0">
               <div className="text-xs sm:text-sm font-semibold tracking-wide text-white dark:text-[#EAF2FF] truncate">
-                VorldX Attendance Kiosk
+                Attendance Management Kiosk
               </div>
               <div className="text-[10px] sm:text-[11px] text-slate-400 dark:text-[#7E93B5] flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
@@ -247,7 +247,7 @@ export const KioskPage: React.FC = () => {
             Scan to Record Attendance
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 dark:text-[#7E93B5] max-w-md mx-auto px-2">
-            Point your VorldX Employee Mobile App camera at the QR code below. Code automatically rotates every 18 seconds to prevent replay.
+            Point your Employee Mobile App camera at the QR code below. Code automatically rotates every 18 seconds to prevent replay.
           </p>
         </div>
 
@@ -410,7 +410,7 @@ export const KioskPage: React.FC = () => {
       <footer className="px-6 py-3 border-t border-slate-900 dark:border-[#203653] text-center text-xs text-slate-400 dark:text-[#7E93B5] flex flex-col sm:flex-row items-center justify-between gap-2 bg-slate-950/60 dark:bg-[#071020]/80">
         <div className="flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-emerald-500" />
-          <span>VorldX Enterprise Attendance System</span>
+          <span>Attendance Management System</span>
         </div>
         <div>
           Official Office Terminal • Session ID:{' '}

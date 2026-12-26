@@ -7,7 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 
 class Settings(BaseSettings):
-    APP_NAME: str = Field(default="VorldX Attendance API")
+    APP_NAME: str = Field(default="Attendance Management System API")
     ENVIRONMENT: str = Field(default="development")
     DEBUG: bool = Field(default=False)
 

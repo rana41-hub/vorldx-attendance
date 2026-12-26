@@ -1,4 +1,4 @@
-# VorldX Attendance Management System
+# Attendance Management System
 
 Enterprise-grade, full-stack employee attendance tracking, policy calculation, and leave management system built for high-performance workforce operations.
 
@@ -6,14 +6,14 @@ Enterprise-grade, full-stack employee attendance tracking, policy calculation, a
 
 ## 1. Project Overview
 
-The **VorldX Attendance Management System** is a unified workforce management platform engineered to eliminate manual attendance leakage, eliminate time fraud and buddy-punching, enforce organizational shift compliance, and streamline leave and remote work workflows.
+The **Attendance Management System** is a unified workforce management platform engineered to eliminate manual attendance leakage, eliminate time fraud and buddy-punching, enforce organizational shift compliance, and streamline leave and remote work workflows.
 
 ### Target Users
 * **Human Resources & System Administrators**: Manage employee records, monitor live attendance and presence metrics across departments, review and approve leave/WFH requests, configure working hour policies, simulate policy adjustments, inspect immutable audit trails, and export audited compliance reports.
 * **Employees**: Self-service clock-in and clock-out via rotating dynamic office QR codes, real-time work-shift timer monitoring, attendance history inspection, and self-service submission of leave and Work-from-Home (WFH) requests.
 
 ### Core Problems Addressed
-1. **Buddy Punching & Static QR Fraud**: Standard QR codes and manual registers allow employees to share images or clock in on behalf of absent colleagues. VorldX resolves this through **dynamic, server-rotated QR sessions** that expire every 18 seconds, validated cryptographically on the server.
+1. **Buddy Punching & Static QR Fraud**: Standard QR codes and manual registers allow employees to share images or clock in on behalf of absent colleagues. This system resolves this through **dynamic, server-rotated QR sessions** that expire every 18 seconds, validated cryptographically on the server.
 2. **Ambiguous Shift & Overtime Calculations**: Built-in rules calculate punctuality (grace periods), half-day thresholds, full-day completion (minimum 8.0 qualifying hours), and overnight shift boundaries crossing midnight.
 3. **Segregation of Duties & Self-Approval Prevention**: Administrators cannot approve or reject their own leave or WFH requests, guaranteeing organizational governance.
 4. **Data Isolation & Privacy**: Employees have strict access only to their own attendance, leave, and WFH records; administrators maintain organization-wide oversight with audit logging on manual record corrections.
@@ -274,8 +274,8 @@ npm start
 
 | Component | Target URL | Expected Response / Purpose |
 |---|---|---|
-| **Backend Root** | `http://localhost:8000/` | `{"message": "VorldX Attendance API is running", "status": "success"}` |
-| **Backend Health** | `http://localhost:8000/health` | `{"status": "healthy", "service": "vorldx-attendance-api", "environment": "development"}` |
+| **Backend Root** | `http://localhost:8000/` | `{"message": "Attendance Management System API is running", "status": "success"}` |
+| **Backend Health** | `http://localhost:8000/health` | `{"status": "healthy", "service": "attendance-management-api", "environment": "development"}` |
 | **Database Probe** | `http://localhost:8000/health/database` | `{"status": "healthy", "database": "connected"}` |
 | **Swagger UI** | `http://localhost:8000/docs` | Interactive OpenAPI 3.0 documentation and testing console |
 | **ReDoc Console** | `http://localhost:8000/redoc` | Alternative formatted API specification viewer |
@@ -290,7 +290,7 @@ Environment configurations are managed via local `.env` files (referenced from `
 
 ### Backend (`backend/.env`)
 ```ini
-APP_NAME=VorldX Employee Attendance System
+APP_NAME=Attendance Management System API
 ENVIRONMENT=development
 DEBUG=true
 PORT=8000
@@ -326,7 +326,7 @@ VITE_API_BASE_URL=http://localhost:8000/api/v1
 
 ## 10. Authentication and Authorization Architecture
 
-VorldX implements a dual-credential identity architecture:
+The system implements a dual-credential identity architecture:
 * **Administrators** authenticate with a designated **Admin ID** (e.g., `ADM-001`).
 * **Employees** authenticate with their assigned **Employee ID** (e.g., `VX-0101`).
 * Standard email login is explicitly blocked to prevent identity collisions and social engineering.

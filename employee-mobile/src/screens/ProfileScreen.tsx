@@ -102,7 +102,7 @@ export const ProfileScreen: React.FC = () => {
   };
 
   const getInitials = () => {
-    if (!currentEmployee) return 'VX';
+    if (!currentEmployee) return 'AM';
     return `${currentEmployee.first_name[0] || ''}${currentEmployee.last_name[0] || ''}`.toUpperCase();
   };
 
@@ -173,7 +173,7 @@ export const ProfileScreen: React.FC = () => {
           >
             <Ionicons name="card-outline" size={12} color={colors.textSecondary} />
             <Text style={[styles.codeBadgeText, { color: colors.textSecondary }]}>
-              {currentEmployee?.employee_code || user?.employee_code || 'VX-0000'}
+              {currentEmployee?.employee_code || user?.employee_code || 'EMP-0000'}
             </Text>
           </View>
         </View>

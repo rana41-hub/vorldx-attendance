@@ -75,7 +75,7 @@ export const AttendancePage: React.FC = () => {
         return {
           ...r,
           employee_name: emp ? emp.full_name : `Employee #${r.employee_id}`,
-          employee_code: emp ? emp.employee_code : `VX-${r.employee_id}`,
+          employee_code: emp ? emp.employee_code : `EMP-${r.employee_id}`,
           department: emp ? emp.department : 'General',
         };
       });

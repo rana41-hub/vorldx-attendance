@@ -1,6 +1,6 @@
 """
 Day 13 — Comprehensive Integration and Security Test Suite
-VorldX Attendance Management System (October 24, 2026)
+Attendance Management System (October 24, 2026)
 
 Test Coverage:
 - Phase Two: Authentication Integration (Admin login, Employee ID login, JWT signature/expiry/tamper, deactivated accounts)

@@ -1,6 +1,6 @@
-# VorldX Attendance System — Administrator Web Application
+# Attendance Management System — Administrator Web Application
 
-The **VorldX Admin Web Application** is the centralized HR and security control panel for the VorldX Attendance Management System. Built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**, it integrates directly with the shared FastAPI backend.
+The **Admin Web Application** is the centralized HR and security control panel for the Attendance Management System. Built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**, it integrates directly with the shared FastAPI backend.
 
 ---
 

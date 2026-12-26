@@ -92,7 +92,7 @@ export const LoginPage: React.FC = () => {
             <Building2 className="w-8 h-8" />
           </div>
           <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-[#EAF2FF]">
-            VorldX Attendance Control
+            Attendance Management System
           </h1>
           <p className="text-xs text-slate-500 dark:text-[#7E93B5] mt-1 font-medium">
             Enterprise Administrator Portal & Security Console
@@ -191,7 +191,7 @@ export const LoginPage: React.FC = () => {
 
           <div className="mt-6 pt-4 border-t border-slate-100 dark:border-[#203653]/60 text-center">
             <p className="text-[11px] text-slate-400 dark:text-[#7E93B5]">
-              Protected Organization Resource &bull; VorldX Security Architecture
+              Protected Organization Resource &bull; Attendance Management System
             </p>
           </div>
         </div>

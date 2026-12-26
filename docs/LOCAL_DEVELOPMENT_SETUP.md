@@ -1,6 +1,6 @@
 # Local Development Environment Setup Guide
 
-This guide provides end-to-end instructions for configuring, installing, and running the **VorldX Attendance Management System** on a local development workstation.
+This guide provides end-to-end instructions for configuring, installing, and running the **Attendance Management System** on a local development workstation.
 
 ---
 
@@ -21,7 +21,7 @@ Ensure the following tools are installed on your workstation before starting:
 
 ## 2. PostgreSQL Database Setup
 
-The VorldX backend uses two separate local databases:
+The backend uses two separate local databases:
 1. `vorldx_attendance`: Primary local development database containing seed employee records, attendance records, and policies.
 2. `vorldx_test`: Automated testing database used exclusively by `pytest`.
 
@@ -83,7 +83,7 @@ Copy-Item .env.example .env
 
 Open `backend/.env` in your editor and configure your local database connection parameters:
 ```ini
-APP_NAME=VorldX Employee Attendance System
+APP_NAME=Attendance Management System API
 ENVIRONMENT=development
 DEBUG=true
 PORT=8000
@@ -93,7 +93,7 @@ ALLOWED_ORIGINS=http://localhost:5173,http://localhost:3000,http://localhost:808
 DATABASE_URL=postgresql+psycopg://postgres:<YOUR_POSTGRES_PASSWORD>@localhost:5432/vorldx_attendance
 TEST_DATABASE_URL=postgresql+psycopg://postgres:<YOUR_POSTGRES_PASSWORD>@localhost:5432/vorldx_test
 
-SECRET_KEY=vorldx_super_secret_local_dev_jwt_key_2026_change_in_production
+SECRET_KEY=replace_with_a_strong_local_dev_jwt_key_change_in_production
 ALGORITHM=HS256
 ACCESS_TOKEN_EXPIRE_MINUTES=60
 

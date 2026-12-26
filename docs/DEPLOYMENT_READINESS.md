@@ -1,4 +1,4 @@
-# VorldX Production Deployment Readiness Plan
+# Attendance Management System — Production Deployment Readiness Plan
 
 > [!IMPORTANT]
 > **DEPLOYMENT STATUS: EXPLICITLY PROHIBITED AT THIS MILESTONE**  
@@ -32,7 +32,7 @@ Every architecture component has been audited and categorized into one of four d
 | **Attendance Flow** | Dynamic QR Kiosk Engine | **Verified Locally** | Kiosk 18s rotation and SHA-256 hash validation tested end-to-end. Target: Dedicated hardware kiosk in office lobby. |
 | **Mobile App** | Expo Application Bundle | **Partially Verified** | `npx tsc --noEmit` passes with 0 errors. Target: EAS Build for Android App Bundle (`.aab`) and iOS (`.ipa`). |
 | **Mobile App** | Physical Camera QR Scan | **Not Verified** | Code implemented with `expo-camera`. Physical scanning requires physical hardware on same network. |
-| **Observability** | Centralized Logging | **Future Deployment Task** | Structured Python logging (`vorldx.app`) functional. Target: Ship JSON logs to Datadog or CloudWatch. |
+| **Observability** | Centralized Logging | **Future Deployment Task** | Structured Python logging (`attendance.app`) functional. Target: Ship JSON logs to Datadog or CloudWatch. |
 | **Observability** | Exception Monitoring | **Future Deployment Task** | Target: Integrate Sentry SDK for real-time frontend and backend uncaught exception alerts. |
 | **Rate Limiting** | Brute-Force Abuse Defense | **Future Deployment Task** | Basic validation in place. Target: Redis-backed rate limiting (SlowAPI) on `/auth/login` and `/attendance/check-in`. |
 
@@ -103,7 +103,7 @@ Production secrets must never be committed to source control or baked into Docke
 | `DEBUG` | Set strictly to `false`. Prevents stack trace disclosure in error responses. | Standard |
 | `DATABASE_URL` | Managed RDS connection string with SSL mode (`sslmode=require`). | **Critical Secret** |
 | `SECRET_KEY` | High-entropy 64-character random hexadecimal key generated via `openssl rand -hex 32`. | **Critical Secret** |
-| `ALLOWED_ORIGINS` | Comma-separated list of exact production domains (e.g., `https://attendance.vorldx.com`). | Sensitive |
+| `ALLOWED_ORIGINS` | Comma-separated list of exact production domains (e.g., `https://attendance.company.com`). | Sensitive |
 | `ORGANIZATION_TIMEZONE`| Fixed to `Asia/Kolkata`. | Standard |
 | `QR_CODE_EXPIRATION_SECONDS` | Fixed to `18`. | Standard |
 

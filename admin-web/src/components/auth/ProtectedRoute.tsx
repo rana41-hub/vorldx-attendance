@@ -14,7 +14,7 @@ export const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ childr
           <div className="h-10 w-10 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-lg animate-pulse">
             <Building2 className="w-6 h-6" />
           </div>
-          <span className="font-bold text-xl text-white tracking-wide">VorldX</span>
+          <span className="font-bold text-base sm:text-xl text-white tracking-wide">Attendance Management System</span>
         </div>
         <div className="h-1.5 w-48 bg-slate-800 rounded-full overflow-hidden">
           <div className="h-full bg-indigo-500 rounded-full animate-indeterminate" />

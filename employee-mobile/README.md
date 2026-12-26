@@ -1,6 +1,6 @@
-# VorldX Employee Mobile Application
+# Employee Mobile Application
 
-React Native (Expo SDK 57) mobile self-service portal for the VorldX Employee Attendance Management System.
+React Native (Expo SDK 57) mobile self-service portal for the Attendance Management System.
 
 ---
 
@@ -9,7 +9,7 @@ React Native (Expo SDK 57) mobile self-service portal for the VorldX Employee At
 The employee mobile application allows organization personnel to securely authenticate, track presence, view attendance audit logs, submit leave applications, request remote work (WFH), and manage their profile.
 
 - **Framework**: React Native 0.86 with Expo SDK 57 & TypeScript
-- **Styling**: Native StyleSheet styling adhering to VorldX corporate theme
+- **Styling**: Native StyleSheet styling adhering to the corporate theme
 - **Security & Storage**: JWT Bearer token authentication stored via `@react-native-async-storage/async-storage`
 - **Backend Integration**: Communicates directly with the FastAPI REST API (`/api/v1`)
 - **Isolation**: Automatic role and identity scoping enforced by the backend (`/auth/me`, `/attendance`, `/leave`, `/wfh`)
@@ -67,7 +67,7 @@ npm run web        # Preview in browser
 ## 5. Employee Authentication
 
 - **Identifier**: Unique assigned **Employee ID** (e.g. `VX-0101`). Email addresses are strictly rejected at the form and API level to ensure separation of identity and credentials.
-- **Role Enforcement**: Only users with the `EMPLOYEE` role can access the mobile portal. Administrator credentials (`ADM-001`) are rejected with an explicit prompt to use the VorldX Admin Web portal.
+- **Role Enforcement**: Only users with the `EMPLOYEE` role can access the mobile portal. Administrator credentials (`ADM-001`) are rejected with an explicit prompt to use the Admin Web portal.
 - **Session Restoration**: On launch, the app verifies the cached JWT token with `GET /api/v1/auth/me`. Expired or invalid tokens automatically clear the session and return to the login screen.
 
 ### Verified Test Credentials

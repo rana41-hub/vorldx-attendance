@@ -1,1 +1,1 @@
-"""Core business and domain services for VorldX Attendance System."""
+"""Core business and domain services for Attendance Management System."""

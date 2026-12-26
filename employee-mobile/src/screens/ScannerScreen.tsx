@@ -50,7 +50,7 @@ const parseScannedQR = (
       if (parsed.type !== 'VORLDX_OFFICE_QR') {
         return {
           valid: false,
-          error: 'Unrecognized QR code. Please scan an official VorldX Office Kiosk display.',
+          error: 'Unrecognized QR code. Please scan an official Office Kiosk display.',
         };
       }
       if (!parsed.token || typeof parsed.token !== 'string' || !parsed.token.trim()) {
@@ -168,7 +168,7 @@ export const ScannerScreen: React.FC<ScannerScreenProps> = ({ onSuccess, onCance
       } else if (lower.includes('rotated') || lower.includes('revoked')) {
         userFriendlyMsg = 'QR code was recently refreshed. Please scan the latest code on the screen.';
       } else if (lower.includes('invalid qr') || lower.includes('invalid') || lower.includes('missing')) {
-        userFriendlyMsg = 'Invalid QR code. Please scan the official VorldX office terminal.';
+        userFriendlyMsg = 'Invalid QR code. Please scan the official office terminal.';
       } else if (
         lower.includes('401') ||
         lower.includes('unauthorized') ||

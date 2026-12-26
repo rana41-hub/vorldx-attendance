@@ -162,7 +162,7 @@ export const EmployeesPage: React.FC = () => {
 
   const handleOpenAccountModal = (emp: Employee) => {
     setAccountModalEmp(emp);
-    setAccountEmail(`emp_${emp.employee_code.toLowerCase()}@vorldx.com`);
+    setAccountEmail(`emp_${emp.employee_code.toLowerCase()}@company.com`);
     setAccountPassword('');
   };
 
@@ -478,7 +478,7 @@ export const EmployeesPage: React.FC = () => {
                 <input
                   type="text"
                   required
-                  placeholder="e.g., VX-0105"
+                  placeholder="e.g., EMP-0105"
                   value={formData.employee_code}
                   onChange={(e) => setFormData({ ...formData, employee_code: e.target.value })}
                   className="w-full bg-slate-50 dark:bg-[#081426] border border-slate-200 dark:border-[#203653] rounded-xl px-3 py-2 text-xs font-mono font-semibold text-slate-900 dark:text-[#EAF2FF] focus:outline-none focus:ring-2 focus:ring-indigo-500/20 dark:focus:ring-[#22D3EE]/20 focus:border-indigo-500 dark:focus:border-[#22D3EE] transition-colors"

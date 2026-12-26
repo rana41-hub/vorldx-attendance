@@ -1,4 +1,4 @@
-"""Centralized Attendance Completion and Credit Policy Service for VorldX.
+"""Centralized Attendance Completion and Credit Policy Service for Attendance Management System.
 
 Authoritative source of truth for:
 1. Determining whether an attendance session is open (IN_PROGRESS).

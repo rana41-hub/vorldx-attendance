@@ -39,7 +39,7 @@ export const LoginScreen: React.FC = () => {
     }
 
     if (trimmedId.includes('@')) {
-      setErrorMessage('Please enter your Employee ID (e.g. VX-0101), not your email address.');
+      setErrorMessage('Please enter your Employee ID (e.g. EMP-0101), not your email address.');
       return;
     }
 
@@ -169,7 +169,7 @@ export const LoginScreen: React.FC = () => {
             <Ionicons name="finger-print" size={38} color="#FFFFFF" />
           </View>
           <Text style={[styles.brandTitle, { color: colors.textPrimary }]}>
-            VorldX Attendance
+            Attendance Management System
           </Text>
           <Text style={[styles.brandSubtitle, { color: colors.textSecondary }]}>
             Employee Mobile Self-Service Portal
@@ -230,7 +230,7 @@ export const LoginScreen: React.FC = () => {
               />
               <TextInput
                 style={[styles.textInput, { color: colors.textPrimary }]}
-                placeholder="e.g. VX-0101"
+                placeholder="e.g. EMP-0101"
                 placeholderTextColor={colors.textMuted}
                 value={employeeId}
                 onChangeText={(text) => {
@@ -311,7 +311,7 @@ export const LoginScreen: React.FC = () => {
         </View>
 
         <Text style={[styles.footerNote, { color: colors.textMuted }]}>
-          Authorized VorldX personnel only. All access is logged and verified against organization attendance policies.
+          Authorized personnel only. All access is logged and verified against organization attendance policies.
         </Text>
       </ScrollView>
 

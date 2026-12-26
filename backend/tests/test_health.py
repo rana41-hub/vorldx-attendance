@@ -6,7 +6,7 @@ def test_root_endpoint(client):
     assert response.status_code == 200
     data = response.json()
     assert data["status"] == "success"
-    assert "VorldX Attendance API" in data["message"]
+    assert "Attendance Management System API" in data["message"]
 
 
 def test_health_endpoint(client):
@@ -14,7 +14,7 @@ def test_health_endpoint(client):
     assert response.status_code == 200
     data = response.json()
     assert data["status"] == "healthy"
-    assert data["service"] == "vorldx-attendance-api"
+    assert data["service"] == "attendance-management-api"
     assert data["environment"] == settings.ENVIRONMENT
 
 

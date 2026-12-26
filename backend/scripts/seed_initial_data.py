@@ -1,4 +1,4 @@
-"""Idempotent database seeding script for VorldX Attendance System.
+"""Idempotent database seeding script for Attendance Management System.
 Seeds default administrator account and core reference data if not present.
 """
 import sys
